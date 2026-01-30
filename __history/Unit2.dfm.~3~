@@ -1,0 +1,57 @@
+object Form2: TForm2
+  Left = 0
+  Top = 0
+  Caption = 'Form2'
+  ClientHeight = 441
+  ClientWidth = 624
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  TextHeight = 15
+  object cmbStagiaire: TComboBox
+    Left = 32
+    Top = 32
+    Width = 249
+    Height = 23
+    TabOrder = 0
+    Text = 'cmbStagiaire'
+  end
+  object DateTimePicker1: TDateTimePicker
+    Left = 32
+    Top = 96
+    Width = 249
+    Height = 23
+    Date = 46015.000000000000000000
+    Time = 0.666178796294843800
+    TabOrder = 1
+  end
+  object Memo1: TMemo
+    Left = 32
+    Top = 137
+    Width = 249
+    Height = 209
+    Lines.Strings = (
+      'Memo1')
+    TabOrder = 2
+  end
+  object Button1: TButton
+    Left = 136
+    Top = 352
+    Width = 75
+    Height = 25
+    Caption = 'btnSave'
+    TabOrder = 3
+    OnClick = Button1Click
+  end
+  object ComboBox1: TComboBox
+    Left = 32
+    Top = 67
+    Width = 249
+    Height = 23
+    TabOrder = 4
+    Text = 'ComboBox1'
+  end
+end
